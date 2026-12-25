@@ -1,118 +1,86 @@
-<h1 align="center">Hi there, I'm Maciej 👋</h1>
-
-<p>
-🎓 1st-semester Master's student in Data Science (AI-focused) at Cracow University of Technology <br/>
-💼 C# / .NET developer – building custom add-ons and integrations for the enova365 ERP <br/>
-💻 Passionate about full-stack development and self-hosting <br/>
-🏔️ In my free time, I enjoy hiking, playing football, and spending time with friends <br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:1f6feb&height=190&section=header&text=Maciej%20Malina&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=.NET%20developer%20%C2%B7%20Data%20Science%20(AI)%20%C2%B7%20self-hosting&descAlignY=58&descSize=17" alt="Maciej Malina" width="100%" />
 </p>
 
----
+I build add-ons and integrations for the **enova365 ERP** in C#/.NET, and I'm doing a Master's in **Data Science (AI)** at Cracow University of Technology. After hours I run my own home lab and see how much AI I can fit on hardware I already own.
 
-## 🛠️ Tech Stack
+## 🧰 Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,php,symfony,js,react,postgres,docker,linux,raspberrypi,bash,git&perline=13" alt="C#, .NET, Python, PHP, Symfony, JavaScript, React, PostgreSQL, Docker, Linux, Raspberry Pi, Bash, Git" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" />
+  <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
+  <img src="https://img.shields.io/badge/enova365-0a66c2?style=flat-square" alt="enova365" />
+</p>
+
+## 🚀 Projects
 
 <table>
   <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" />
-      <br/>Python
+    <td width="50%" valign="top">
+      <h3>🏠 <a href="https://github.com/MaciejMalina/homelab">JARVIS homelab</a></h3>
+      My home assistant: an always-on Raspberry Pi, a server that wakes only when needed, a phone turned into a touch panel, a Discord bot and local AI.
+      <br/><br/><code>Python</code> <code>C#</code> <code>Docker</code> <code>n8n</code> <code>Ollama</code>
     </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" />
-      <br/>C#
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" alt=".NET" />
-      <br/>.NET
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
-      <br/>JavaScript
+    <td width="50%" valign="top">
+      <h3>📥 <a href="https://github.com/MaciejMalina/jarvis-inbox">Jarvis Inbox</a></h3>
+      Send anything from Discord or Android. Rules sort the obvious cases, a local model handles the rest: tasks, calendar, notes, documents, films.
+      <br/><br/><code>Python</code> <code>Android</code> <code>Ollama</code> <code>WebDAV</code>
     </td>
   </tr>
   <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="48" height="48" alt="PHP" />
-      <br/>PHP
+    <td width="50%" valign="top">
+      <h3>🏙️ <a href="https://github.com/MaciejMalina/FixOurCity">FixOurCity</a></h3>
+      My engineering thesis: residents report city problems with a photo and a map pin, the administration handles them.
+      <br/><br/><code>Symfony</code> <code>React</code> <code>PostgreSQL</code> <code>RabbitMQ</code>
     </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" />
-      <br/>React
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SQL Server" />
-      <br/>SQL Server
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" />
-      <br/>PostgreSQL
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/MaciejMalina/bench-gtx960">LLMs on a GTX 960</a></h3>
+      What can an old graphics card still do? Benchmarks of local models: speed, answer quality and tool calling.
+      <br/><br/><code>Python</code> <code>Ollama</code> <code>llama.cpp</code>
     </td>
   </tr>
   <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" />
-      <br/>Docker
+    <td width="50%" valign="top">
+      <h3>🎮 Roblox games <sub>private repos</sub></h3>
+      I design and ship games in Luau, with Python simulators that balance their economy and difficulty before players do.
+      <br/><br/><code>Luau</code> <code>Python</code> <code>game balancing</code>
     </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" />
-      <br/>Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" />
-      <br/>Linux
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="48" height="48" alt="Raspberry Pi" />
-      <br/>Raspberry Pi
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.simpleicons.org/n8n" width="48" height="48" alt="n8n" />
-      <br/>n8n
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.simpleicons.org/ollama/9ca3af" width="48" height="48" alt="Ollama" />
-      <br/>Ollama
+    <td width="50%" valign="top">
+      <h3>🛒 Metal-Mix <sub>private repo</sub></h3>
+      Website and online shop for a company, connected with its ERP system.
+      <br/><br/><code>PrestaShop</code> <code>Django</code> <code>SQL Server</code>
     </td>
   </tr>
 </table>
 
----
+## 🏠 How my home lab works
 
-## 🌟 Featured Projects
+```mermaid
+flowchart LR
+    phone["📱 Phone panel<br/>voice commands"] --> pi
+    discord["💬 Discord bot"] --> pi
+    pc["🖥️ PC agent (C#)"] --> pi
+    pi["🍓 Raspberry Pi · 24/7<br/>panel · tasks · DNS · proxy"] -- "Wake-on-LAN" --> server
+    server["🗄️ Server · on demand<br/>Ollama · n8n · Nextcloud<br/>Paperless · Jellyfin · backups"]
+    server -. "shuts down when idle" .-> server
+```
 
-### [FixOurCity](https://github.com/MaciejMalina/FixOurCity)
-Community-powered app for reporting city issues – built with PHP and React
+## 🔭 Right now
 
-### [Metal-Mix](https://github.com/MaciejMalina/Metal-Mix)
-Fully functional website of metal-mix company
+- 🧠 Running speech recognition and language models **locally**, with no cloud where it isn't needed
+- 🎮 Using a gaming PC as a part-time GPU node for the home lab
+- 🕹️ Working on Roblox games
 
----
+## 🏔️ Away from the keyboard
 
-## 🔭 I’m currently working on 
-
-### JARVIS – self-hosted home lab
-My own home assistant and automation platform: an always-on Raspberry Pi (orchestration, DNS, Discord bot, wake word) plus a Debian server woken on demand via Wake-on-LAN, running local AI (Ollama, Whisper), n8n workflows, Postgres, Qdrant and Nextcloud – with voice commands, a home dashboard and a Discord bot on top.
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MaciejMalina&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <br>
-  <img src="https://streak-stats.demolab.com/?user=MaciejMalina&theme=radical" alt="Streak Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaciejMalina&layout=compact&theme=radical" alt="Top Langs" />
-</p>
-
----
-
-## 🔍 Fun Extras
+Hiking and football.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=F7971E&center=true&width=435&lines=C%23+%2F+.NET+developer+%7C+ERP+integrations;Data+Science+%26+AI+Master's+student;Building+JARVIS+%E2%80%93+my+home+AI+lab;Hiker+%7C+Football+fan+%7C+Code+lover" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:512BD4&height=90&section=footer" alt="" width="100%" />
 </p>
-
----
