@@ -68,6 +68,7 @@ flowchart LR
     pc["🖥️ PC agent (C#)"] --> pi
     pi["🍓 Raspberry Pi · 24/7<br/>panel · tasks · DNS · proxy"] -- "Wake-on-LAN" --> server
     server["🗄️ Server · on demand<br/>Ollama · n8n · Nextcloud<br/>Paperless · Jellyfin · backups"]
+    server -- "Wake-on-LAN" --> gaming["🎮 Gaming PC · GPU node<br/>heavy AI jobs, only when<br/>nobody is playing or working"]
     server -. "shuts down when idle" .-> server
 ```
 
